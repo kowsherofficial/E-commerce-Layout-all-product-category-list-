@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AyanShop</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">AyanShop</div>
+    <nav class="nav-links">
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+      <a href="#">Sign In</a>
+      <a href="#">Sign Up</a>
+      <a href="#">Cart</a>
+    </nav>
+    <div class="search-box">
+      <input type="text" placeholder="Search..." />
+      <button>Search</button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="img-slide">
+      <button class="prev">❮</button>
+      <button class="next">❯</button>
+      <div class="slides">
+        <img src="img/hero1.jpg" alt="Hero Image 1">
+        <img src="img/hero2.jpg" alt="Hero Image 2">
+        <img src="img/hero3.jpg" alt="Hero Image 3">
+        <img src="img/hero4.jpg" alt="Hero Image 4">
+        <img src="img/hero5.jpg" alt="Hero Image 5">
+        <img src="img/hero6.jpg" alt="Hero Image 6">
+        <img src="img/hero7.jpg" alt="Hero Image 7">
+        <img src="img/hero8.jpg" alt="Hero Image 8">
+        <img src="img/hero9.jpg" alt="Hero Image 9">
+        <img src="img/hero10.jpg" alt="Hero Image 10">
+      </div>
+    </div>
+  </section>
+
+  <!-- Main content -->
+  <main class="main-content">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h2>Sidebar</h2>
+      <div class="extra-links">
+        <a href="#">New Link</a>
+        <a href="#">Link 1</a>
+        <a href="#">Link 2</a>
+        <a href="#">Link 3</a>
+        <a href="#">Link 4</a>
+        <a href="#">Link 5</a>
+      </div>
+    </aside>
+
+    <!-- Product Section -->
+    <section class="products">
+  <div class="product-header">
+    <button id="allProductsBtn" class="all-products-btn">All Products Here</button>
+    
+    <!-- Category Dropdown -->
+    <div class="category-dropdown">
+      <button id="categoryBtn" class="category-btn">Category ▼</button>
+      <div id="categoryList" class="dropdown-list">
+        <a href="#" data-category="all">All</a>
+        <a href="#" data-category="shirt">Shirts</a>
+        <a href="#" data-category="electrical">Electrical</a>
+        <a href="#" data-category="plumbing">Plumbing</a>
+        <a href="#" data-category="gadget">Gadgets</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="productGrid" class="product-grid">
+    <!-- Each product must have data-category -->
+    <div class="product-card" data-category="shirt">
+      <img src="img/red-shirt.jpg" alt="Cotton Shirt" class="product-img">
+      <h3 class="product-name">Men’s Cotton Shirt</h3>
+      <p class="brand">Ayan Collection</p>
+      <div class="price"><span class="new-price">৳850</span></div>
+    </div>
+
+    <div class="product-card" data-category="electrical">
+      <img src="img/electrical.jpg" alt="Electrical Tool" class="product-img">
+      <h3 class="product-name">Smart LED Light</h3>
+      <p class="brand">Ayan Electric</p>
+      <div class="price"><span class="new-price">৳1200</span></div>
+    </div>
+
+    <div class="product-card" data-category="plumbing">
+      <img src="img/plumbing.jpg" alt="Plumbing Tool" class="product-img">
+      <h3 class="product-name">Plumbing Kit</h3>
+      <p class="brand">Ayan Tools</p>
+      <div class="price"><span class="new-price">৳950</span></div>
+    </div>
+
+    <div class="product-card" data-category="gadget">
+      <img src="img/watch1.jpg" alt="Smart Watch" class="product-img">
+      <h3 class="product-name">Smart Watch</h3>
+      <p class="brand">Ayan Tech</p>
+      <div class="price"><span class="new-price">৳3000</span></div>
+    </div>
+  </div>
+</section>
+
+
+      <div class="product-grid">
+        <!-- Repeat your product-card divs as needed -->
+        <div class="product-card">
+          <img src="img/red-shirt.jpg" alt="Men’s Cotton Shirt" class="product-img">
+          <h3 class="product-name">Men’s Cotton Shirt</h3>
+          <p class="brand">Brand: Ayan Collection</p>
+          <p class="short-desc">Comfortable cotton shirt for summer.</p>
+          <div class="rating">⭐ 4.6 (215 reviews)</div>
+          <div class="price">
+            <span class="old-price">৳1200</span>
+            <span class="new-price">৳850</span>
+          </div>
+        </div>
+        <div class="product-card">
+          <img src="img/red-shirt.jpg" alt="Men’s Cotton Shirt" class="product-img">
+          <h3 class="product-name">Men’s Cotton Shirt</h3>
+          <p class="brand">Brand: Ayan Collection</p>
+          <p class="short-desc">Comfortable cotton shirt for summer.</p>
+          <div class="rating">⭐ 4.6 (215 reviews)</div>
+          <div class="price">
+            <span class="old-price">৳1200</span>
+            <span class="new-price">৳850</span>
+          </div>
+        </div>
+        <div class="product-card">
+          <img src="img/red-shirt.jpg" alt="Men’s Cotton Shirt" class="product-img">
+          <h3 class="product-name">Men’s Cotton Shirt</h3>
+          <p class="brand">Brand: Ayan Collection</p>
+          <p class="short-desc">Comfortable cotton shirt for summer.</p>
+          <div class="rating">⭐ 4.6 (215 reviews)</div>
+          <div class="price">
+            <span class="old-price">৳1200</span>
+            <span class="new-price">৳850</span>
+          </div>
+        </div>
+        <div class="product-grid">
+        <!-- Repeat your product-card divs as needed -->
+        <div class="product-card">
+          <img src="img/red-shirt.jpg" alt="Men’s Cotton Shirt" class="product-img">
+          <h3 class="product-name">Men’s Cotton Shirt</h3>
+          <p class="brand">Brand: Ayan Collection</p>
+          <p class="short-desc">Comfortable cotton shirt for summer.</p>
+          <div class="rating">⭐ 4.6 (215 reviews)</div>
+          <div class="price">
+            <span class="old-price">৳1200</span>
+            <span class="new-price">৳850</span>
+          </div>
+        </div>
+        <div class="product-card">
+          <img src="img/red-shirt.jpg" alt="Men’s Cotton Shirt" class="product-img">
+          <h3 class="product-name">Men’s Cotton Shirt</h3>
+          <p class="brand">Brand: Ayan Collection</p>
+          <p class="short-desc">Comfortable cotton shirt for summer.</p>
+          <div class="rating">⭐ 4.6 (215 reviews)</div>
+          <div class="price">
+            <span class="old-price">৳1200</span>
+            <span class="new-price">৳850</span>
+          </div>
+        </div>
+        <div class="product-card">
+          <img src="img/red-shirt.jpg" alt="Men’s Cotton Shirt" class="product-img">
+          <h3 class="product-name">Men’s Cotton Shirt</h3>
+          <p class="brand">Brand: Ayan Collection</p>
+          <p class="short-desc">Comfortable cotton shirt for summer.</p>
+          <div class="rating">⭐ 4.6 (215 reviews)</div>
+          <div class="price">
+            <span class="old-price">৳1200</span>
+            <span class="new-price">৳850</span>
+          </div>
+        </div>
+        <!-- Add more products (6–8 per row) -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-section about">
+        <h2 class="footer-logo">AyanShop</h2>
+        <p>We provide the best quality fashion, gadgets, and accessories at affordable prices. 
+        Shop smart, shop with AyanShop!</p>
+      </div>
+
+      <div class="footer-section links">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">All Products</a></li>
+          <li><a href="#">Categories</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section support">
+        <h3>Customer Support</h3>
+        <ul>
+          <li><a href="#">FAQs</a></li>
+          <li><a href="#">Shipping & Delivery</a></li>
+          <li><a href="#">Return Policy</a></li>
+          <li><a href="#">Payment Options</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section social">
+        <h3>Follow Us</h3>
+        <div class="social-links">
+          <a href="#"><img src="icons/facebook.svg" alt="Facebook"></a>
+          <a href="#"><img src="icons/instagram.svg" alt="Instagram"></a>
+          <a href="#"><img src="icons/twitter.svg" alt="Twitter"></a>
+          <a href="#"><img src="icons/youtube.svg" alt="YouTube"></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 AyanShop | All Rights Reserved | Developed by MD Kowsher Sorker</p>
+    </div>
+  </footer>
+</footer>
+  <script src="script.js"></script>
+</body>
+</html>
